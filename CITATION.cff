@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "MinReact"
+type: software
+abstract: "Strip a genome-scale metabolic model down to its minimal reactomes, the smallest sets of reactions that still support growth, and find all the alternatives."
+authors:
+  - given-names: "Gayathri"
+    family-names: "Sambamoorthy"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/MinReact"
+url: "https://ramanlab.github.io/software/minreact/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "MinReact: a systematic approach for identifying minimal metabolic networks"
+  authors:
+    - given-names: "Gayathri"
+      family-names: "Sambamoorthy"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "Bioinformatics"
+  year: 2020
+  volume: "36"
+  start: "4309"
+  end: "4315"
+  doi: "10.1093/bioinformatics/btaa497"
+
